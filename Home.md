@@ -17,7 +17,19 @@ PlayerController player = GetGame().GetPlayerController();
 ### Get Chimera Character associated to Entity:
 SCR_ChimeraCharacter char = SCR_ChimeraCharacter.Cast(pUserEntity);
 
-
+### Input a component into replication
+`override void OnPostInit(IEntity owner)`
+	`{`
+		`super.OnPostInit(owner);`
+		`SetEventMask(owner, EntityEvent.INIT);`
+		`owner.SetFlags(EntityFlags.ACTIVE, true);`
+			
+		`RplComponent rpl = RplComponent.Cast(owner.FindComponent(RplComponent));`
+		`if (rpl) `
+		`{`
+			`rpl.InsertToReplication();`
+		`}`
+	`}		`
 
 
 
