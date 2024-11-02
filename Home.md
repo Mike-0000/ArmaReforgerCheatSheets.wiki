@@ -24,7 +24,6 @@ override void OnPostInit(IEntity owner)
 		super.OnPostInit(owner);
 		SetEventMask(owner, EntityEvent.INIT);
 		owner.SetFlags(EntityFlags.ACTIVE, true);
-			
 		RplComponent rpl = RplComponent.Cast(owner.FindComponent(RplComponent));
 		if (rpl) 
 		{
