@@ -1,13 +1,13 @@
-YOU CAN ONLY MAKE RPC CALLS FROM A PLAYER OWNED COMPONENT, YOU CANNOT MAKE AN RPC CALL FROM A NON-PLAYER ENTITY OWNED COMPONENT.
+## YOU CAN ONLY MAKE RPC CALLS FROM A PLAYER OWNED COMPONENT, YOU CANNOT MAKE AN RPC CALL FROM A NON-PLAYER ENTITY OWNED COMPONENT.
 
-Define a RPC receiver:
+### Define a RPC receiver:
 [RplRpc(RplChannel.Reliable, RplRcver.Server)] void RpcAsk_ExampleFunction(){ }
 
-Call to an RPC Receiver:
+### Call to an RPC Receiver:
 Rpc(RpcAsk_ExampleFunction, var1, var2);
 
-Get Player Controller (Running as a component on the Player Entity!)
+### Get Player Controller (Running as a component on the Player Entity!)
 PlayerController player = GetGame().GetPlayerController();
 
-Get Chimera Character associated to Entity:
+### Get Chimera Character associated to Entity:
 SCR_ChimeraCharacter char = SCR_ChimeraCharacter.Cast(pUserEntity);
