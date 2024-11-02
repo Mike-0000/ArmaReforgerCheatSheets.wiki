@@ -9,3 +9,12 @@ void RpcAsk_ExampleFunction(){
 
 Rpc(RpcAsk_ExampleFunction, var1, var2);
 
+
+### Get Player Controller (Running as a component on the Player Entity!)
+
+PlayerController player = GetGame().GetPlayerController();
+
+
+### Get Chimera Character associated to Entity:
+
+SCR_ChimeraCharacter char = SCR_ChimeraCharacter.Cast(pUserEntity);
