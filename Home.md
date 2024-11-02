@@ -29,7 +29,7 @@ SCR_ChimeraCharacter char = SCR_ChimeraCharacter.Cast(pUserEntity);
 		{
 			rpl.InsertToReplication();
 		}
-	}`		
+	}		
 
 
 
