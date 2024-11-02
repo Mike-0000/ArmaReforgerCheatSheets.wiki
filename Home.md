@@ -6,7 +6,7 @@
 ### Call to an RPC Receiver:
 Rpc(RpcAsk_ExampleFunction, var1, var2);
 
-### Get Player Controller (Running as a component on the Player Entity!)
+### Get Player Controller (Running as a component on the Player Entity only!)
 PlayerController player = GetGame().GetPlayerController();
 
 ### Get Chimera Character associated to Entity:
