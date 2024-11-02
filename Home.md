@@ -1,7 +1,11 @@
 
 # Bulk Data
 
-
+### Replicate a Variable
+```
+[RplProp()]
+string exampleVariable;
+```
 ### Define a RPC receiver:
 ```
 [RplRpc(RplChannel.Reliable, RplRcver.Server)]
