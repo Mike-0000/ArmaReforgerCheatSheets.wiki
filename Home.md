@@ -2,7 +2,7 @@
 
 ### Define a RPC receiver:
 
-[RplRpc(RplChannel.Reliable, RplRcver.Server)] /n
+[RplRpc(RplChannel.Reliable, RplRcver.Server)] -
 void RpcAsk_ExampleFunction(){ }
 
 ### Call to an RPC Receiver:
