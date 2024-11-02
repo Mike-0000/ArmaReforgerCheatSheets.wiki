@@ -18,7 +18,7 @@ PlayerController player = GetGame().GetPlayerController();
 SCR_ChimeraCharacter char = SCR_ChimeraCharacter.Cast(pUserEntity);
 
 ### Input a component into replication
-``
+```
 override void OnPostInit(IEntity owner)
 	{
 		super.OnPostInit(owner);
@@ -30,7 +30,7 @@ override void OnPostInit(IEntity owner)
 			rpl.InsertToReplication();
 		}
 	}		
-``
+```
 
 
 
