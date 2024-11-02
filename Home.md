@@ -1,5 +1,8 @@
 ## YOU CAN ONLY MAKE RPC CALLS FROM A PLAYER OWNED COMPONENT, YOU CANNOT MAKE AN RPC CALL FROM A NON-PLAYER ENTITY OWNED COMPONENT.
 
+## Bulk Data
+
+
 ### Define a RPC receiver:
 
 [RplRpc(RplChannel.Reliable, RplRcver.Server)]
