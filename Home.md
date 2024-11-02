@@ -1,4 +1,3 @@
-### YOU CAN ONLY MAKE RPC CALLS FROM A PLAYER OWNED COMPONENT, YOU CANNOT MAKE AN RPC CALL FROM A NON-PLAYER ENTITY OWNED COMPONENT.
 
 # Bulk Data
 
@@ -17,3 +16,15 @@ PlayerController player = GetGame().GetPlayerController();
 
 ### Get Chimera Character associated to Entity:
 SCR_ChimeraCharacter char = SCR_ChimeraCharacter.Cast(pUserEntity);
+
+
+
+
+
+
+
+
+
+
+
+## YOU CAN ONLY MAKE RPC CALLS FROM A PLAYER OWNED COMPONENT, YOU CANNOT MAKE AN RPC CALL FROM A NON-PLAYER ENTITY OWNED COMPONENT.
